@@ -1,34 +1,88 @@
-# Spring Boot
-demo/target/
+# ==========================================
+# Spring Boot / Java / Maven
+# ==========================================
+target/
+**/target/
 demo/.mvn/
 demo/mvnw
 demo/mvnw.cmd
 demo/.back_run.log
-demo/uploads/
+*.jar
+*.war
+*.class
 
-# Node / React
-frontend/node_modules/
-frontend/dist/
-frontend/.vite/
+# ==========================================
+# Node.js / React / Vite
+# ==========================================
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+**/.vite/
 
+# ==========================================
+# Python / FastAPI / ML & RAG Services
+# ==========================================
+.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# ==========================================
+# Local Databases
+# ==========================================
+data/
+*.mv.db
+*.trace.db
+*.sqlite
+*.sqlite3
+*.db
+
+# ==========================================
+# Vector Store (ChromaDB) & Uploaded Files
+# ==========================================
+chroma_db/
+**/chroma_db/
+chroma/
+vector_db/
+uploads/
+**/uploads/
+
+# ==========================================
 # IDE / Editor
+# ==========================================
 .vscode/
 .idea/
 *.iml
 *.iws
 *.ipr
 
-# OS
+# ==========================================
+# OS & Temp Files
+# ==========================================
 .DS_Store
 Thumbs.db
+desktop.ini
+*.swp
+*.tmp
 
-# Misc
+# ==========================================
+# Logs & Scratch Files
+# ==========================================
 *.log
-*.trace.db
 remote_branches.txt
-.env
-chroma_db/
-__pycache__/
-*.pyc
-.venv/
-uploads/
